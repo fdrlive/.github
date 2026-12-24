@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎥 FDR LIVE
+# 🎥 FDR Live
 
 ### Lo sport come non lo hai mai visto
 
